@@ -55,7 +55,7 @@ It’s a powerful system rooted in simplicity.
 
 If you're new to ChestLink, begin by exploring:
 
-* [Installation & Setup](#)
+* [Installation & Setup](https://github.com/SergeantFuzzy/ChestLink?tab=readme-ov-file#-installation)
 * [Player Guide](#)
 * [Admin Guide](#)
 * [Configuration](#)

@@ -2,16 +2,17 @@
 
 |Command / Usage | Permission Node | Description |
 |----------------|-----------------|-------------|
-|/chestlink bind <name>|Permission: `chestlink.bind`|Bind a placed chest to a new virtual inventory.|
-|/chestlink open <id, name>|Permission: `chestlink.open`|Open one of your linked inventories.|
 |/chestlink | Permission: `chestlink.menu` | Open the GUI menu showing all linked inventories.|
-|/chestlink rename <id, name> <newName> | Permission: `chestlink.rename` | Rename a linked inventory.|
-|/chestlink reset <id, name> | Permission: `chestlink.reset` | Reset/wipe the contents of a linked inventory.
+|/chestlink bind <name>|Permission: `chestlink.bind`|Bind a placed chest to a new virtual inventory.|
 |/chestlink delete <id, name> | Permission: `chestlink.delete` | Delete a linked inventory completely.|
+|/chestlink help | Permission: `chestlink.use` | Show basic help for all player commands.|
 |/chestlink info <id, name> | Permission: `chestlink.use` | View basic info about a linked inventory.|
 |/chestlink limits | Permission: `chestlink.use` | View your chest limits.|
-|/chestlink help | Permission: `chestlink.use` | Show basic help for all player commands.|
-|/chestlink tp <id, name> _(optional)_ | Permission: `chestlink.tp` | Teleport to the original physical chest (if enabled).|
+|/chestlink open <id, name>|Permission: `chestlink.open`|Open one of your linked inventories.|
+|/chestlink rename <id, name> <newName> | Permission: `chestlink.rename` | Rename a linked inventory.|
+|/chestlink reset <id, name> | Permission: `chestlink.reset` | Reset/wipe the contents of a linked inventory.
+|/chestlink share <id, name> <player> | Permission: `chestlink.share` | Share access to a linked chest with another player (view/modify via GUI). |
+|/chestlink tp <id, name> _(optional)_ | Permission: `chestlink.tp` | Teleport to the physical chest associated with a linked inventory (if enabled in config). |
 
 
 ## Player Permission Nodes
@@ -20,14 +21,15 @@
 
 |Permission Node|Description|
 |---------------|-----------|
-|`chestlink.use` | General command access.|
 |`chestlink.bind` | Bind a chest to a virtual inventory.
-|`chestlink.open` | Open linked inventories.
+|`chestlink.delete` | Delete inventories.
 |`chestlink.menu` | Access the GUI menu.
+|`chestlink.open` | Open linked inventories.
 |`chestlink.rename` | Rename inventories.
 |`chestlink.reset` | Reset/wipe inventories.
-|`chestlink.delete` | Delete inventories.
+|`chestlink.share` | Share linked chests with other players. |
 |`chestlink.tp` | Teleport to bound chest (if enabled).
+|`chestlink.use` | General command access. |
 
 
 ### Chest Limit Permissions

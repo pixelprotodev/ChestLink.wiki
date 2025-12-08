@@ -1,1 +1,1 @@
-Features
+[Features](https://github.com/SergeantFuzzy/ChestLink/wiki/Features)
